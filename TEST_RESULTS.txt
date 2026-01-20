@@ -1,0 +1,80 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\navee\AppData\Local\Python\pythoncore-3.14-64\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\navee\Desktop\azure-ai-deployment-manager
+plugins: asyncio-1.3.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 29 items
+
+tests/test_server.py::TestMCPServer::test_check_endpoint_tool_schema PASSED [  3%]
+tests/test_server.py::TestMCPServer::test_delete_deployment_tool_schema PASSED [  6%]
+tests/test_server.py::TestMCPServer::test_deploy_model_tool_schema PASSED [ 10%]
+tests/test_server.py::TestMCPServer::test_handle_check_endpoint_tool_call PASSED [ 13%]
+tests/test_server.py::TestMCPServer::test_handle_delete_deployment_tool_call PASSED [ 17%]
+tests/test_server.py::TestMCPServer::test_handle_deploy_model_tool_call PASSED [ 20%]
+tests/test_server.py::TestMCPServer::test_handle_invalid_tool_call PASSED [ 24%]
+tests/test_server.py::TestMCPServer::test_handle_list_deployments_tool_call PASSED [ 27%]
+tests/test_server.py::TestMCPServer::test_handle_monitor_capabilities_tool_call PASSED [ 31%]
+tests/test_server.py::TestMCPServer::test_list_deployments_tool_schema PASSED [ 34%]
+tests/test_server.py::TestMCPServer::test_monitor_capabilities_tool_schema PASSED [ 37%]
+tests/test_server.py::TestMCPServer::test_server_initialization PASSED   [ 41%]
+tests/test_server.py::TestMCPServer::test_tools_defined PASSED           [ 44%]
+tests/test_tools.py::TestDeploymentManager::test_audit_log_creation PASSED [ 48%]
+tests/test_tools.py::TestDeploymentManager::test_check_endpoint_health PASSED [ 51%]
+tests/test_tools.py::TestDeploymentManager::test_check_endpoint_health_nonexistent PASSED [ 55%]
+tests/test_tools.py::TestDeploymentManager::test_delete_deployment PASSED [ 58%]
+tests/test_tools.py::TestDeploymentManager::test_delete_deployment_nonexistent PASSED [ 62%]
+tests/test_tools.py::TestDeploymentManager::test_deploy_model_creates_endpoint_url PASSED [ 65%]
+tests/test_tools.py::TestDeploymentManager::test_deploy_model_success PASSED [ 68%]
+tests/test_tools.py::TestDeploymentManager::test_list_deployments_all PASSED [ 72%]
+tests/test_tools.py::TestDeploymentManager::test_list_deployments_by_resource_group PASSED [ 75%]
+tests/test_tools.py::TestDeploymentManager::test_list_deployments_by_status PASSED [ 79%]
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities PASSED [ 82%]
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities_has_models PASSED [ 86%]
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities_with_filter PASSED [ 89%]
+tests/test_tools.py::TestCapabilityAggregator::test_get_resource_utilization PASSED [ 93%]
+tests/test_tools.py::TestEnumerations::test_deployment_status_values PASSED [ 96%]
+tests/test_tools.py::TestEnumerations::test_health_status_values PASSED  [100%]
+
+============================== warnings summary ===============================
+tests/test_server.py: 4 warnings
+tests/test_tools.py: 10 warnings
+  C:\Users\navee\Desktop\azure-ai-deployment-manager\src\tools.py:91: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "created_at": datetime.utcnow().isoformat(),
+
+tests/test_server.py: 4 warnings
+tests/test_tools.py: 10 warnings
+  C:\Users\navee\Desktop\azure-ai-deployment-manager\src\tools.py:92: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "updated_at": datetime.utcnow().isoformat(),
+
+tests/test_server.py::TestMCPServer::test_handle_check_endpoint_tool_call
+tests/test_tools.py::TestDeploymentManager::test_check_endpoint_health
+  C:\Users\navee\Desktop\azure-ai-deployment-manager\src\tools.py:194: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "last_updated": datetime.utcnow().isoformat(),
+
+tests/test_server.py::TestMCPServer::test_handle_check_endpoint_tool_call
+  C:\Users\navee\Desktop\azure-ai-deployment-manager\src\server.py:314: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "checked_at": datetime.utcnow().isoformat(),
+
+tests/test_server.py::TestMCPServer::test_handle_delete_deployment_tool_call
+tests/test_tools.py::TestDeploymentManager::test_audit_log_creation
+tests/test_tools.py::TestDeploymentManager::test_delete_deployment
+  C:\Users\navee\Desktop\azure-ai-deployment-manager\src\tools.py:249: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "deleted_at": datetime.utcnow().isoformat(),
+
+tests/test_server.py::TestMCPServer::test_handle_monitor_capabilities_tool_call
+tests/test_server.py::TestMCPServer::test_handle_monitor_capabilities_tool_call
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities_has_models
+tests/test_tools.py::TestCapabilityAggregator::test_aggregate_capabilities_with_filter
+  C:\Users\navee\Desktop\azure-ai-deployment-manager\src\tools.py:369: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "last_scanned": datetime.utcnow().isoformat(),
+
+tests/test_server.py::TestMCPServer::test_handle_monitor_capabilities_tool_call
+  C:\Users\navee\Desktop\azure-ai-deployment-manager\src\server.py:349: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    "scanned_at": datetime.utcnow().isoformat(),
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 29 passed, 42 warnings in 0.09s =======================
