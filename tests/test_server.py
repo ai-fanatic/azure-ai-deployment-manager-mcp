@@ -103,8 +103,7 @@ class TestMCPServer(unittest.TestCase):
             self.assertEqual(result["deployment"]["name"], "test-dep")
             return True
 
-        loop = asyncio.get_event_loop()
-        self.assertTrue(loop.run_until_complete(run_test()))
+        self.assertTrue(asyncio.run(run_test()))
 
     def test_handle_list_deployments_tool_call(self):
         """Test handling list_deployments tool call"""
@@ -136,8 +135,7 @@ class TestMCPServer(unittest.TestCase):
             self.assertGreater(result["count"], 0)
             return True
 
-        loop = asyncio.get_event_loop()
-        self.assertTrue(loop.run_until_complete(run_test()))
+        self.assertTrue(asyncio.run(run_test()))
 
     def test_handle_check_endpoint_tool_call(self):
         """Test handling check_endpoint tool call"""
@@ -172,8 +170,7 @@ class TestMCPServer(unittest.TestCase):
             self.assertIn("metrics", result)
             return True
 
-        loop = asyncio.get_event_loop()
-        self.assertTrue(loop.run_until_complete(run_test()))
+        self.assertTrue(asyncio.run(run_test()))
 
     def test_handle_monitor_capabilities_tool_call(self):
         """Test handling monitor_capabilities tool call"""
@@ -191,8 +188,7 @@ class TestMCPServer(unittest.TestCase):
             self.assertEqual(len(result["resource_groups_scanned"]), 2)
             return True
 
-        loop = asyncio.get_event_loop()
-        self.assertTrue(loop.run_until_complete(run_test()))
+        self.assertTrue(asyncio.run(run_test()))
 
     def test_handle_delete_deployment_tool_call(self):
         """Test handling delete_deployment tool call"""
@@ -227,8 +223,7 @@ class TestMCPServer(unittest.TestCase):
             self.assertIn("audit_trail", result)
             return True
 
-        loop = asyncio.get_event_loop()
-        self.assertTrue(loop.run_until_complete(run_test()))
+        self.assertTrue(asyncio.run(run_test()))
 
     def test_handle_invalid_tool_call(self):
         """Test handling invalid tool call"""
@@ -242,8 +237,7 @@ class TestMCPServer(unittest.TestCase):
             self.assertIn("error", result)
             return True
 
-        loop = asyncio.get_event_loop()
-        self.assertTrue(loop.run_until_complete(run_test()))
+        self.assertTrue(asyncio.run(run_test()))
 
 
 if __name__ == "__main__":
