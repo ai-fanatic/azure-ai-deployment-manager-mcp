@@ -1,0 +1,33 @@
+{
+  "version": "2.0",
+  "logging": {
+    "applicationInsights": {
+      "samplingSettings": {
+        "isEnabled": true,
+        "initialSamplingPercentage": 1.0,
+        "samplingPercentageIncreaseTimeout": "00:01:00",
+        "samplingPercentageDecreaseTimeout": "00:01:05",
+        "minSamplingPercentage": 0.1,
+        "maxSamplingPercentage": 100.0,
+        "movingAverageRatio": 0.25,
+        "evaluationInterval": "00:01:00",
+        "initialBurst": 100
+      }
+    }
+  },
+  "functionTimeout": "00:05:00",
+  "healthMonitor": {
+    "enabled": true,
+    "healthCheckInterval": "00:00:10"
+  },
+  "extensions": {
+    "durableTask": {
+      "tracing": {
+        "traceInputsAndOutputs": true
+      }
+    }
+  },
+  "functionLanguageWorker": {
+    "pythonVersion": "3.11"
+  }
+}
